@@ -91,6 +91,9 @@ Depth of Modulation of PIN Diode
 Method A: Decibel Method (from VSWR / Power Meter) Depth of Modulation (dB) = Reading_ON - Reading_OFF Depth of Modulation = 34.2 dB - 18.6 dB = 15.6 dB
 
 Method B: Percentage Modulation Method (from CRO trace) m = [(Vmax - Vmin) / (Vmax + Vmin)] * 100% m = [(1.85 - 0.31) / (1.85 + 0.31)] * 100% m = (1.54 / 2.16) * 100% = 71.30%
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d2f47fc-d12a-42af-8eca-c8b31d28d64d" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/e42764e2-cd8c-4283-8213-0cd4bfbafa1f" />
+
 
 ## Precautions
 
